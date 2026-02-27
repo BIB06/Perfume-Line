@@ -1,0 +1,219 @@
+@media (max-width: 1200px) {
+  .nav .container {
+    max-width: 960px;
+  }
+
+  .collection .container {
+    max-width: 960px;
+  }
+
+  .collection img {
+    display: flex;
+    max-width: 500px;
+    width: 100%;
+    object-fit: cover;
+  }
+}
+
+@media (max-width: 992px) {
+  .nav .container {
+    max-width: 720px;
+  }
+
+  .nav .menu {
+    gap: 75px;
+  }
+
+  .header h1 {
+    font-size: 90px;
+    margin-bottom: 70px;
+  }
+
+  .header .more,
+  .about p,
+  .collection p,
+  .discover {
+    font-size: 18px;
+  }
+
+  .header .more {
+    line-height: 350%;
+    width: 150px;
+  }
+
+  .about {
+    max-width: 720px;
+    margin: 75px auto;
+    gap: 35px;
+  }
+
+  .title {
+    font-size: 36px;
+    line-height: 175%;
+  }
+
+  .collection {
+    gap: 70px;
+  }
+
+  .collection .container {
+    max-width: 720px;
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 35px;
+  }
+
+  .left {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 35px;
+  }
+
+  .bold {
+    width: 100%;
+    margin: 0;
+    font-size: 28px;
+  }
+
+  .container:nth-of-type(2) .bold {
+    margin: 0;
+  }
+
+  .collection p {
+    width: 100%;
+    margin: 0;
+  }
+
+  .discover {
+    width: 130px;
+    line-height: 350%;
+  }
+
+  footer .nav {
+    margin-top: 90px;
+    height: 195px;
+    padding: 60px 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav .container {
+    max-width: 540px;
+  }
+
+  .nav .menu {
+    gap: 30px;
+  }
+
+  .nav .icons-menu {
+    gap: 20px;
+  }
+
+  .header {
+    height: 500px;
+  }
+
+  .header h1 {
+    font-size: 60px;
+    margin-bottom: 40px;
+  }
+
+  .header .more,
+  .about p,
+  .collection p,
+  .discover {
+    font-size: 14px;
+  }
+
+  .header .more {
+    line-height: 300%;
+    width: 110px;
+  }
+
+  .about {
+    max-width: 540px;
+    margin: 50px auto;
+    gap: 25px;
+  }
+
+  .title {
+    font-size: 26px;
+    line-height: 160%;
+  }
+
+  .collection {
+    gap: 50px;
+  }
+
+  .collection .container {
+    max-width: 540px;
+    gap: 25px;
+  }
+
+  .left {
+    gap: 25px;
+  }
+
+  .bold {
+    font-size: 20px;
+  }
+
+  .discover {
+    width: 90px;
+    line-height: 275%;
+  }
+
+  footer .nav {
+    margin-top: 50px;
+    height: 175px;
+    padding: 50px 0;
+  }
+}
+
+@media (max-width: 576px) {
+  body {
+    padding-bottom: 50px;
+  }
+
+  .container {
+    max-width: 100%;
+  }
+
+  .nav .burger {
+    display: flex;
+  }
+
+  body>.nav .menu {
+    background: rgba(0, 0, 0, 0.8);
+    position: fixed;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100dvh;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: 0.5s;
+  }
+
+  .burger:focus~.menu {
+    left: 0;
+  }
+
+  .nav .icons-menu {
+    gap: 55px;
+  }
+
+  footer {
+    display: none;
+  }
+}
+
+@media (max-width: 428px) {
+  .header h1 {
+    font-size: 45px;
+  }
+}
